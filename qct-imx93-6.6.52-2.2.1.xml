@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- 1. NXP manifest: referenced verbatim, never modified -->
+  <include name="imx-6.6.52-2.2.1.xml"/>
+
+  <!-- 2. Quectel public GitHub: one remote for every platform -->
+  <remote name="qct"
+          fetch="https://github.com/Quectel-SR"/>
+
+  <!-- 3. Platform layer: branch during development, sha on release -->
+  <project name="meta-quectel-imx93" remote="qct"
+           path="sources/meta-quectel-imx93"
+           revision="scarthgap_6.6.52-2.2.1_qct01"
+           upstream="scarthgap_6.6.52-2.2.1_qct01"/>
+
+</manifest>
